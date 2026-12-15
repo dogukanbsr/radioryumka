@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'unsafe-inline';connect-src wss://radioryumka-v1-chat.ambalaj-online.workers.dev;form-action 'none';base-uri 'none'">
+<title>Radio Ryumka · Sohbet yönetimi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2eb;color:#35221d;font:16px/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:24px 16px}
+h1{font:600 clamp(24px,5vw,36px) Georgia,serif;margin:0 0 16px}header,form,nav,.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}header b{color:#82472c;letter-spacing:.1em;font-size:12px}
+button,input,select{font:inherit;padding:10px 12px;background:white;color:inherit;border:1px solid #d8cdc1;border-radius:9px;max-width:100%}input{min-width:0;flex:1 1 180px}button{cursor:pointer}button:hover{border-color:#914e33}button.primary,[aria-pressed=true]{background:#623523;color:white}button.danger{color:#a22625}button:disabled{opacity:.55}article,#login{padding:16px;background:white;border:1px solid #e5dbcf;border-radius:14px;margin:12px 0;overflow-wrap:anywhere}article p{margin:6px 0 14px;white-space:pre-wrap}small{color:#85563d}.actions>*{font-size:14px}nav{margin:20px 0 12px}#status{color:#943226;white-space:pre-wrap}#login{max-width:500px}#login label{display:block;width:100%}#count{color:#215d48}[hidden]{display:none!important}
+</style><script src="/admin/panel.js" defer></script></head>
+<body><main>
+<header><b>RADIO RYUMKA</b><button id="logout" hidden>Çıkış yap</button></header>
+<h1>Sohbet yönetimi</h1>
+<form id="login"><label for="pass">Yönetici parolası</label><input id="pass" type="password" required autocomplete="current-password" maxlength="128"><button class="primary">Giriş yap</button></form>
+<p id="status" role="status"></p>
+<section id="board" hidden>
+<strong id="count"></strong>
+<nav><button id="chat">Mesajlar</button><button id="flags">Şikâyetler</button><button id="blocks">Engeller</button></nav>
+<form id="compose"><input id="body" placeholder="Moderatör mesajı" aria-label="Moderatör mesajı" maxlength="250" required><button class="primary">Gönder</button></form>
+<div id="rows"></div>
+<button id="clear" class="danger">Tüm sohbeti temizle</button>
+</section></main></body></html>
